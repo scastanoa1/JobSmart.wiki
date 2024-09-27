@@ -1,1 +1,1 @@
-Esta semana realizamos la reunión sobre la retroalimentación del Sprint 1. En esta hablamos de qué hicimos y cómo vamos a seguir trabajando. Para la próxima semana vamos a realizar la priorización de requisitos, y nos dividiremos los requisitos a realizar. 
+Esta semana realizamos la reunión sobre la retroalimentación del Sprint 1. En esta hablamos de qué hicimos y cómo vamos a seguir trabajando. Para la próxima semana vamos a realizar la priorización de historias de usuario, y nos dividiremos las historias de usuario a realizar. 
