@@ -1,0 +1,1 @@
+Esta semana realizamos la entrega del primer sprint, por lo que hicimos la primera aproximación del código y el entregable. Además, realizamos distintos diagramas, que nos ayudan a ubicarnos mejor en cómo realizar el proyecto.
