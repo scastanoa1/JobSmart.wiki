@@ -1,0 +1,1 @@
+Esta semana realizamos la reunión para la distribución y priorización de historias de usuario. Para la próxima semana cada uno comenzará el desarrollo de sus historias de usuario correspondientes. 
