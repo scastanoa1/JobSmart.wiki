@@ -1,0 +1,1 @@
+Esta semana terminamos de desarrollar las historias de usuario correspondientes, terminando así con el desarrollo del código para este sprint, y teniendo el PMV. Además, desarrollamos el entregable correspondiente a este sprint. Para la próxima semana realizaremos la reunión de para la evaluación del sprint 2. 
