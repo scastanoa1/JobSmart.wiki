@@ -1,0 +1,1 @@
+Esta semana terminamos de hablar con respecto a las historias de usuario restantes y nos las repartimos para su desarrollo. Para la próxima semana comenzaremos a desarrollar las historias de usuario.
