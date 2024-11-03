@@ -1,0 +1,1 @@
+Esta semana realizamos la entrega del segundo sprint. Además, realizamos la evaluación del sprint y discutimos con respecto a las últimas historias de usuario que nos quedan pendientes. Para la próxima semana vamos a determinar que últimos detalles debemos tener para la entrega del último sprint.
