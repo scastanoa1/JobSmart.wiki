@@ -7,3 +7,4 @@ Welcome to the JobSmart wiki!
 - [Weekly septiembre 27](https://github.com/scastanoa1/JobSmart/wiki/Weekly-septiembre-27)
 ### Evaluación Sprint
 1. [Evaluación Sprint 1](https://github.com/scastanoa1/JobSmart/wiki/Evaluación-Sprint-1)
+2. [Evaluación Sprint 2](https://github.com/scastanoa1/JobSmart/wiki/Evaluación-Sprint-2)
