@@ -1,0 +1,1 @@
+Esta semana seguimos con el desarrollo de las historias de usuario y el entregable del último sprint. Además, hablamos con respecto a las generalidades del proyecto, para poderlo exponer el día dela entrega. Para la próxima semana terminaremos con todo el desarrollo y el entregable.
